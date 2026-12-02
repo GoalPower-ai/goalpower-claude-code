@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "goalpower": {
+      "type": "http",
+      "url": "https://app.goalpower.ai/mcp"
+    }
+  }
+}

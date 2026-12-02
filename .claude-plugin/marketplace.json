@@ -1,0 +1,14 @@
+{
+  "name": "goalpower",
+  "owner": {
+    "name": "GoalPower"
+  },
+  "description": "GoalPower's plugin for Claude Code: your job search plan, in Claude Code.",
+  "plugins": [
+    {
+      "name": "goalpower",
+      "source": "./",
+      "description": "Your GoalPower job search, in Claude Code."
+    }
+  ]
+}

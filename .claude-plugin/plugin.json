@@ -1,0 +1,14 @@
+{
+  "name": "goalpower",
+  "displayName": "GoalPower",
+  "version": "1.0.0-rc.1",
+  "description": "Connects Claude Code to your GoalPower job search: your plan and its steps, what you've kept, your search, and what happened along the way. Needs a GoalPower account; sign in through /mcp.",
+  "author": { "name": "GoalPower" },
+  "homepage": "https://goalpower.ai",
+  "license": "MIT",
+  "keywords": ["goalpower", "job-search", "career", "plan"],
+  "privacyPolicyUrl": "https://goalpower.ai/privacy",
+  "termsOfServiceUrl": "https://goalpower.ai/terms",
+  "supportUrl": "https://goalpower.ai/help",
+  "documentationUrl": "https://goalpower.ai/help"
+}
