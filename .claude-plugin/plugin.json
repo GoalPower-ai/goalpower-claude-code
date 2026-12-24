@@ -1,7 +1,7 @@
 {
   "name": "goalpower",
   "displayName": "GoalPower",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Connects Claude Code to your GoalPower job search: your plan and its steps, what you've kept, your search, and what happened along the way. Needs a GoalPower account; sign in through /mcp.",
   "author": {
     "name": "GoalPower"
