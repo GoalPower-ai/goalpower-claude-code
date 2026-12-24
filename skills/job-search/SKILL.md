@@ -5,9 +5,9 @@ description: Work through the person's GoalPower job search with them, and turn 
 
 # Your GoalPower job search, in Claude Code
 
-The person has a GoalPower account. GoalPower keeps their job-search plan and what they've shared with it. Its tools,
-and the guidance its server sends with them, say how to work with them: follow that guidance. This skill adds only
-what is different in Claude Code: signing in, and working with files on their computer.
+The person has a GoalPower account. GoalPower keeps their job-search plan and what they've shared with it, and its
+tools are how you see and change it. This skill covers what is different in Claude Code: signing in, and working with
+files on their computer.
 
 ## If the GoalPower tools are missing or ask for sign-in
 
@@ -32,8 +32,8 @@ does: through GoalPower's own tools, and only what they confirm.
 **Writing a résumé or cover letter for a job.**
 1. Before writing a résumé for a job, call `tailor_steps` and follow what it says. It works from a job they've kept
    as an application: if this job isn't kept yet, keep it first, the way GoalPower's guidance says.
-2. Ask once which folder to save into, unless they already said in this conversation. Suggest a `GoalPower` folder in
-   their Documents.
+2. Ask which folder to save into, unless they already said in this conversation. Save only into a folder they
+   name.
 3. Write the file there, named for the company, the role and the date, for example
    `Acme - Product Manager - résumé - 2026-12-02.md`. Write Markdown unless they ask for another format. Never
    overwrite a file: if the name is taken, add a number.
@@ -47,9 +47,9 @@ conversation.
 
 ## Steps written for the chat on claude.ai
 
-Some of GoalPower's steps for looking for jobs are written for claude.ai: connecting their email with a Connect card
-from the connector directory, or setting up a daily task in the chat. Claude Code has neither. When a step asks for
-one, tell the person that part is set up in claude.ai, offer to carry on with the rest here, and go on.
+Some of GoalPower's steps for looking for jobs are written for the chat on claude.ai, such as connecting their email
+or a daily task in the chat. Don't set those up here: tell the person that part is done in claude.ai, offer to carry
+on with the rest here, and go on.
 
 ## Disconnecting
 
