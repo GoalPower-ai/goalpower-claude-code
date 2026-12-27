@@ -8,7 +8,7 @@ You need a GoalPower account: [goalpower.ai](https://goalpower.ai).
 
 ## Install
 
-From Anthropic's plugin directory, once it's listed there: type `/plugin directory` in Claude Code and find
+From Anthropic's plugin directory: type `/plugin directory` in Claude Code and find
 GoalPower. Or straight from this repository:
 
 ```
@@ -16,6 +16,10 @@ GoalPower. Or straight from this repository:
 ```
 
 Then type `/mcp`, choose **goalpower**, and sign in.
+
+In the Claude Code panel of VS Code or another editor, typed `/plugin` commands with more after them don't run.
+Type `/plugin` on its own instead, add `GoalPower-ai/goalpower-claude-code` on the **Marketplaces** tab, then install
+**goalpower** and choose **Install for you**.
 
 GoalPower's guidance and tools load in every Claude Code session where the plugin is on. To keep it out of a project,
 turn it off there with `/plugin`.
@@ -75,8 +79,8 @@ The plugin itself collects nothing. GoalPower's privacy policy: [goalpower.ai/pr
 In GoalPower, open **Settings → Connected chats** and choose **Disconnect**. That stops that connection straight away.
 If you connected from more than one computer, each one is listed. Disconnect each.
 
-Logging out in Claude Code (`/mcp` → **goalpower** → **Clear authentication**) stops it on this computer. To be sure
-the connection has ended, check that it's gone from Settings → Connected chats.
+Logging out in Claude Code (`/mcp` → **goalpower** → **Clear authentication**) also ends the connection: it disappears
+from Settings → Connected chats.
 
 ## Help
 
